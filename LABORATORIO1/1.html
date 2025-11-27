@@ -1,0 +1,83 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>LAB 1</title>
+        <link rel="stylesheet" href="/LABORATORIO1/1.css">
+    </head>
+    <body>
+        
+        <section class="sec">
+            <header>
+                <a href="#"><img src="/LABORATORIO1/img/LOGO pepsi.png.png" class="logo"></a>
+                <ul>
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#">Nosotros</a></li>
+                    <li><a href="#">Contáctenos</a></li>
+                    <li><a href="#">Servicios</a></li>
+                    <li><a href="#">Productos</a></li>
+                </ul>
+            </header>
+
+        <div class="content">
+            <div class="textBox">
+                <h2>Bienvenidos</h2>
+                <p>Lorem ipsum dolor sit amet consectetur 
+                    adipisicing elit. Deleniti nulla, fuga 
+                    harum minima autem sapiente beatae ab 
+                    aliquid voluptatibus maiores assumenda 
+                    fugiat quibusdam hic expedita saepe vitae 
+                    totam! Delectus, pariatur.</p>
+            </div>
+            <div class="imgBox">
+                <img src="/LABORATORIO1/img/pepsi azul.png.png" class="pepsi">
+            </div>
+        </div>
+        
+        <ul class="thumb">
+            <li>
+                <img 
+                src="/LABORATORIO1/img/pepsi azul pequeña.png.png" 
+                onclick="imgSlider('./imagenes/pepsi001.png');changeBgcolor('#0062be')"
+                > 
+            </li>
+            <li>
+                <img 
+                src="/LABORATORIO1/img/pepsi blanca.png.png" 
+                onclick="imgSlider('./imagenes/pepsi002.png');changeBgcolor('#e60c2c')"
+                >
+            </li>
+            <li>
+                <img 
+                src="/LABORATORIO1/img/pepsi negra.png.png" 
+                onclick="imgSlider('./imagenes/pepsi003.png');changeBgcolor('#1e1e1e')"
+                >
+            </li>
+        </ul>
+
+        <ul class="sci">
+            <li>
+                <a href="#"><img src="/LABORATORIO1/img/facebook.png.png" alt="facebook"></a>
+            </li>
+            <li>
+                <a href="#"><img src="/LABORATORIO1/img/twitter.png.png" alt="twitter"></a>
+            </li>
+            <li>
+                <a href="#"><img src="/LABORATORIO1/img/ig.png.png" alt="instagram"></a>
+            </li>
+        </ul>
+        </section>
+
+        <script type="text/javascript">
+            function imgSlider(anything) {
+                document.querySelector(".pepsi").src = anything;
+            }
+
+            function changeBgcolor(color) {
+                const sec = document.querySelector(".sec");
+                sec.style.background = color;
+            }
+        </script>
+        </body>
+    </html>
